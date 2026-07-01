@@ -1,0 +1,175 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #e9eef5;
+}
+
+.container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.formulario {
+    width: 400px;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.15);
+}
+
+.formulario h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #263238;
+}
+
+.formulario label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #333;
+}
+
+.formulario input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 18px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.formulario button {
+    width: 100%;
+    padding: 12px;
+    background: #1976d2;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.formulario button:hover {
+    background: #0d47a1;
+}
+
+.pagamento-professor {
+    margin-top: 20px;
+    padding: 25px;
+    background: #f5f9ff;
+    border: 1px solid #cfd8dc;
+    border-radius: 12px;
+}
+
+.pagamento-professor h2 {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+    color: #1a237e;
+}
+
+.pagamento-professor .detalhes {
+    font-size: 0.95rem;
+    color: #455a64;
+    line-height: 1.6;
+}
+
+.pagamento-professor .valor {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #0d47a1;
+}
+.menu-painel {
+            width: 450px;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.15);
+        }
+
+        .menu-painel h1 {
+            text-align: center;
+            margin-bottom: 10px;
+            color: #263238;
+            font-size: 1.8rem;
+        }
+
+        .menu-painel p {
+            text-align: center;
+            color: #607d8b;
+            margin-bottom: 30px;
+            font-size: 0.95rem;
+        }
+
+        /* Grupo de botões de navegação */
+        .botoes-grupo {
+            display: flex;
+            flex-direction: column;
+            gap: 15px; /* Espaçamento entre os botões */
+        }
+
+        /* Links estilizados como os seus botões */
+        .btn-link {
+            display: block;
+            text-align: center;
+            width: 100%;
+            padding: 14px;
+            background: #1976d2;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-size: 16px;
+            font-weight: bold;
+            transition: background 0.2s ease;
+        }
+
+        .btn-link:hover {
+            background: #0d47a1;
+        }
+
+        /* Estilo complementar sutil para diferenciar a ação de ocorrência */
+        .btn-link.ocorrencia {
+            background: #263238;
+        }
+
+        .btn-link.ocorrencia:hover {
+            background: #10171a;
+        }
+        .btn-cancelar {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    background: #cfd8dc;
+    color: #263238;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+    text-align: center;
+}
+
+.btn-cancelar:hover {
+    background: #b0bec5;
+}
+.btn-voltar {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    color: #455a64;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.btn-voltar:hover {
+    text-decoration: underline;
+    color: #263238;
+}

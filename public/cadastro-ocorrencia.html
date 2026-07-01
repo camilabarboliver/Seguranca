@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Ocorrencia</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <main class="container">
+        <form class="formulario" action="/cadastrar-ocorrencia" method="POST">
+            <h1>Cadastrar Ocorrencia</h1>
+
+              <label for="id_cidadao">Identificação do Cidadão</label>
+            <input type="text" id="id_cidadao" name="id_cidadao" required>
+
+             <label for="id_agente_seguranca">Identificação do Agente de Segurança</label>
+            <input type="text" id="id_agente_seguranca" name="id_agente_seguranca" required>
+
+             <label for="id_bairro">Identificação do Bairro</label>
+            <input type="text" id="id_bairro" name="id_bairro" required>
+
+
+            <label for="tipo_ocorrencia">Tipo de Ocorrência</label>
+            <input type="text" id="tipo_ocorrencia" name="tipo_ocorrencia" required>
+
+             <label for="descricao">Descrição</label>
+            <input type="text" id="descricao" name="descricao" required>
+
+            <label for="data_hora_ocorrencia">Data e Hora</label>
+            <input type="datetime-local" id="data_hora_ocorrencia" name="data_hora_ocorrencia" required>
+
+             <label for="status">Status(Aberta/Em atendimento/Encerrada)</label>
+            <input type="text" id="status" name="status" required>
+
+            
+
+            <button type="submit">Salvar</button>
+            <a href="index.html" class="btn-voltar">Voltar</a>
+        </form>
+    </main>
+
+
+<script>
+    const parametros = new URLSearchParams(window.location.search);
+
+    if (parametros.get("sucesso") === "true") {
+        alert("Ocorrencia cadastrada com sucesso!");
+    }
+</script>
+</body>
+</html>

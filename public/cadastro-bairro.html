@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">    
+    <title>Bairro</title>
+</head>
+<body>
+    
+    <main class="container">
+        <form class="formulario" action="/cadastrar-bairro" method="POST">
+            <h1>Cadastrar Bairro</h1>
+
+            
+            
+
+            <label for="nome_do_bairro">Nome do Bairro</label>
+            <input type="text" id="nome_do_bairro" name="nome_do_bairro" required>
+
+            <label for="zona">Zona(Norte/Sul/Leste/Oeste/Central)</label>
+            <input type="text" id="zona" name="zona" required>
+
+            <label for="populacao_estimada">População Estimada</label>
+            <input type="number" id="populacao_estimada" name="populacao_estimada" min="0" required>
+
+            <label for="observacoes">Observações</label>
+            <input type="text" id="observacoes" name="observacoes">
+
+            <button type="submit" >Salvar </button>
+            
+            <a href="index.html" class="btn-voltar">Voltar</a>
+        </form>
+    </main>
+
+    <script>
+        
+        
+        // Alerta de sucesso caso venha da URL
+        const parametros = new URLSearchParams(window.location.search);
+        if (parametros.get("sucesso") === "true") {
+            alert("Bairro salvo com sucesso!");
+        }
+    </script>
+</body>
+</html>
